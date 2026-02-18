@@ -1,0 +1,26 @@
+# Compiled output
+out/
+*.class
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.eclipse/
+.settings/
+.project
+.classpath
+
+# Build tools
+target/
+build/
+.gradle/
+*.gradle.kts.bak
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
