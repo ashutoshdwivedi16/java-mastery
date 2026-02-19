@@ -19,6 +19,25 @@ Each module is a self-contained, runnable example with inline explanations.
 | 8 | Optional Enhancements | Java 9–11 | `features/optional/OptionalDemo.java` |
 | 9 | Interface Enhancements & Functional Patterns | Java 8–21 | `features/interfaces/InterfaceEnhancementsDemo.java` |
 | 10 | Exception Handling | Java 7–21 | `features/exceptions/ExceptionsDemo.java` |
+| **11** | **Java Platform Module System (JPMS)** | **Java 9+** | **`modules/` — multi-module project** |
+
+---
+
+## JPMS Multi-Module Demo
+
+A complete **5-module payment processing system** demonstrating:
+- Service Provider Interface (SPI) pattern with `uses` / `provides`
+- Strong encapsulation — non-exported packages are invisible
+- `requires`, `exports`, `requires transitive` directives
+- ServiceLoader-based plugin discovery
+- True separation of API and implementation
+
+**Run it:**
+```bash
+bash compile_modules.sh
+```
+
+**[Full JPMS documentation →](docs/modules/MODULES-README.md)**
 
 ---
 
